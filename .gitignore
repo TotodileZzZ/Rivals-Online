@@ -1,0 +1,19 @@
+# chaves e certificados: cada servidor cria os seus
+servidor/pki/
+# contas e progresso dos jogadores
+servidor/dados/
+servidor/logs/
+# pacotes gravados
+*.bin
+capturas/
+# o que e compilado sai na release
+build/
+out/
+*.o
+*.oelf
+*.prx
+*.asi
+*.dll
+__pycache__/
+*.pyc
+*.log

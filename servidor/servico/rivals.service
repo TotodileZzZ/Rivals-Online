@@ -1,0 +1,14 @@
+[Unit]
+Description=Need for Speed Rivals PS4/PS5 (servidor proprio)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=%h/rivals-local
+ExecStart=/usr/bin/python3 -X utf8 -u %h/rivals-local/servidor/nfsr_server.py --public-ip IP_DO_SERVIDOR --nucleus-port 17443
+Restart=always
+RestartSec=5
+UMask=0077
+
+[Install]
+WantedBy=default.target
